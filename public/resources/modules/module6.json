@@ -1,0 +1,14 @@
+{
+    "id": 6,
+    "title": "EEH Onboarding",
+    "description": "Quick, high-level overview of onboarding topics and APIs to EEH.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["EEH", "HNB", "Onboarding"],
+    "achievements": [],
+    "leaderboard": [
+      { "name": "Alice", "score": 100 },
+      { "name": "Bob", "score": 95 }
+    ]
+  }

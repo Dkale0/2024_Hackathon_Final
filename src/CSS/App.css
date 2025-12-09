@@ -1,0 +1,57 @@
+:root {
+  --secondary: #394048;
+  --primaryContainer: #2D822A;
+  --primary: #5BA63C;
+  --secondaryContainer: #63666A;
+  --highlight: #E8F3C9;
+  --highlight-front: #cce8a4;
+  --border: #B1BAC5;
+  --background: #EFF1F3;
+  --foreground: #FFFFFF;
+  --black: #000000;
+  --charcoal: #394048;
+  --gold: #E9BC26;
+  --onyx: #1C2025;
+  --blue: #6EADFF; 
+  --yellow: #FFF799;
+  --med-green: #E8F5E3;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--charcoal);
+  font-family: Arial, sans-serif;
+}
+
+.arcade-container {
+  display: flex;
+}
+
+h3, p, li {
+  color: var(--charcoal);
+}
+
+.arrow {
+  color: var(--secondary);
+}
+
+/* CSS/App.css */
+.app-container {
+  display: flex; /* Use flexbox to align items horizontally */
+  flex-direction: column; /* Arrange the header vertically */
+  height: 100vh; /* Make sure the app container takes full height */
+}
+
+.main-content {
+  display: flex; /* Align sidebar and content section horizontally */
+  flex: 1; /* Allow the main content area to grow */
+}
+
+
+.content-area {
+  flex-grow: 1; /* Allow content area to fill available space */
+  padding: 20px; /* Add some padding for better appearance */
+  background-color: var(--foreground); /* Optional: use your background color */
+  overflow-y: auto; /* Enable vertical scrolling */
+}
+

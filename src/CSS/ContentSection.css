@@ -1,0 +1,19 @@
+/* CSS/ContentSection.css */
+.content-section {
+  flex: 1; /* Allow content section to take up the remaining space */
+  padding: 20px; /* Add padding */
+  background-color: #fff; /* Example background color */
+  overflow-y: auto; /* Enable vertical scrolling */
+  margin-top: 10px; /* Add a margin-top if needed to separate from header */
+}
+
+
+
+input[type="text"] {
+  width: 98%; /* Full width */
+  padding: 10px; /* Padding for better appearance */
+  margin-bottom: 20px; /* Space below the input */
+  border: 1px solid var(--border);
+  border-radius: 5px; /* Rounded corners */
+  font-size: 1em; /* Font size */
+}

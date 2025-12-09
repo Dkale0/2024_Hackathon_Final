@@ -1,0 +1,130 @@
+/* Card grid container */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); /* Create a responsive grid */
+  gap: 20px; /* Increase gap between cards */
+  padding: 20px; /* Add padding around the container */
+}
+
+/* Card styles */
+.card {
+  position: relative;
+  background-color: var(--highlight);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  height: auto; /* Allow dynamic height based on content */
+  min-height: 300px;
+  width: 85%; /* Full width in the grid cell */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  transition: transform 0.3s ease; /* Smooth scaling */
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 10px; /* Adjust height for visual clarity */
+  background-color: var(--foreground); /* Adjust color for the bar background */
+  border-radius: 5px;
+  margin-top: 10px; /* Space above the progress bar */
+  width: 100%; /* Full width of the card */
+}
+
+.progress {
+  background-color: var(--primary); /* Primary color for the progress fill */
+  height: 100%; /* Full height of the bar */
+  border-radius: 5px;
+}
+
+/* Card Footer */
+.card-footer {
+  display: flex;
+  justify-content: center; /* Center all items in the footer */
+  align-items: center; /* Center vertically */
+  margin-top: 10px; /* Space above the footer */
+}
+
+
+.card:hover {
+  transform: scale(1.05); /* Slight scaling on hover */
+}
+
+/* Title and Favorite Button Wrapper */
+.title-wrapper {
+  display: flex;
+  justify-content: space-between; /* Space between title and button */
+  align-items: center; /* Center items vertically */
+  margin-bottom: 10px; /* Space between title and description */
+}
+
+/* Title always at the top */
+h3 {
+  font-size: 1.2em;
+  flex-grow: 1; /* Allow title to take available space */
+  margin: 0; /* Remove margin */
+}
+
+/* Description directly beneath title */
+p {
+  margin-top: 0; /* No gap at the top */
+  font-size: 0.9em;
+  color: #666;
+  max-height: 90px; /* Initial height for description */
+  overflow: hidden; /* Hide overflowing text */
+  transition: max-height 0.3s ease; /* Smooth expansion */
+}
+
+.card:hover p {
+  max-height: 200px; /* Allow full description to show on hover */
+}
+
+.favorite-btn {
+  background-color: transparent; /* No background */
+  border: none;
+  font-size: 2em;
+  color: var(--gold); /* Gold star */
+  cursor: pointer;
+  outline: none; /* Remove any outline */
+}
+
+.favorite-btn:hover {
+  background-color: transparent; /* No background on hover */
+  color: var(--yellow); /* Change star color to yellow */
+  transform: scale(1.2); /* Optional scaling on hover */
+}
+
+.tags-container {
+  display: flex; /* Use flex to allow multiple tags */
+  flex-wrap: wrap; /* Allow tags to wrap if necessary */
+  gap: 5px; /* Space between tags */
+  margin-bottom: 10px; /* Add space below tags */
+}
+
+.tag {
+  background-color: var(--blue); /* Use the same blue color */
+  color: var(--foreground); /* White text for contrast */
+  padding: 5px 8px; /* Padding for the tags */
+  border-radius: 5px; /* Rounded corners */
+  font-size: 0.8em; /* Smaller font size */
+  text-transform: uppercase; /* Optional: make the text uppercase */
+}
+
+.more-tags {
+  background-color: var(--highlight); /* Style for "more" tag */
+  color: var(--charcoal); /* Contrast color */
+  font-weight: bold; /* Emphasize the "more" tag */
+}
+
+.arrow {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent; /* Adjust size as needed */
+  border-right: 15px solid transparent; /* Adjust size as needed */
+  border-top: 15px solid var(--charcoal); /* Arrow color */
+  margin: 0 auto; /* Center the arrow */
+}

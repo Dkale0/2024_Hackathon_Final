@@ -1,0 +1,167 @@
+  .module-page {
+      width: 100%;
+      padding: 20px;
+      background-color: var(--foreground);
+      border-radius: 10px;
+      box-sizing: border-box;
+      max-height: 100vh; /* Set max height */
+      overflow-y: auto; /* Enable vertical scrolling */
+  }
+  
+  h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+  }
+  
+  p {
+    font-size: 1.1em;
+    color: var(--charcoal);
+  }
+  
+  .tags-container {
+    margin: 10px 0;
+  }
+  
+  .tag {
+    display: inline-block;
+    background-color: var(--blue);
+    color: white;
+    padding: 5px 10px;
+    margin-right: 5px;
+    border-radius: 5px;
+  }
+  
+  .progress-bar-container {
+    margin: 20px 0;
+  }
+  
+  .progress-bar {
+    background-color: var(--border);
+    height: 20px;
+    border-radius: 10px;
+  }
+  
+  .progress {
+    background-color: var(--primary);
+    height: 100%;
+    border-radius: 10px;
+  }
+  
+  .button-container {
+    margin-top: 20px;
+    margin-bottom: 30px; /* Add space between buttons and achievements */
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: var
+  }
+  
+  .module-header {
+    display: flex; /* Use flexbox to align items */
+    justify-content: space-between; /* Space out title and button */
+    align-items: center; /* Center vertically */
+  }
+  
+  .module-header h2 {
+    margin: 0; /* Remove default margin */
+    font-size: 1.8em; /* Adjust as needed */
+  }
+  
+  .favorite-btn-transition {
+    background-color: transparent; /* No background */
+    border: none;
+    font-size: 2em; /* Adjust size */
+    color: var(--gold); /* Gold color */
+    cursor: pointer;
+  }
+  
+  .favorite-btn-transition:hover {
+    color: var(--yellow); /* Yellow on hover */
+  }
+
+
+  /* Achievements */
+  .achievements-list {
+    display: flex;
+    flex-direction: column; /* Stack achievements vertically */
+    gap: 10px; /* Space between achievements */
+  }
+  
+  .achievement-card {
+    background-color: var(--highlight);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px;
+    position: relative; /* Position for pseudo elements */
+    cursor: pointer; /* Indicate it's hoverable */
+    transition: background-color 0.3s ease; /* Smooth background color change */
+    max-width: 300px; /* Set a maximum width */
+    width: 100%; /* Allow card to take full width up to the max width */
+    text-align: center; /* Center title initially */
+  }
+  
+  /* Achievement content */
+  .achievement-content {
+    transition: transform 0.3s ease; /* Smooth transition for content */
+  }
+  
+  /* Achievement title */
+  .achievement-title {
+    font-weight: bold;
+    margin: 0; /* Remove default margin */
+  }
+  
+  /* Initially hide the description */
+  .achievement-desc {
+    max-height: 0; /* Hide the description */
+    overflow: hidden; /* Hide overflowing text */
+    transition: max-height 0.3s ease; /* Smooth transition */
+  }
+  
+  /* Show description on hover */
+  .achievement-card:hover .achievement-desc {
+    max-height: 50px; /* Adjust height as needed to show full description */
+  }
+  
+  /* Change title position on hover */
+  .achievement-card:hover .achievement-title {
+    text-align: left; /* Align title to the left on hover */
+  }  
+
+
+  /* Leaderboard */
+  .leaderboard {
+    margin: 20px 0;
+  }
+
+  .leaderboard-table {
+    width: 100%;
+    border-collapse: collapse; /* Collapse borders */
+  }
+
+  .leaderboard-table th,
+  .leaderboard-table td {
+    padding: 10px;
+    border: 1px solid var(--border);
+    text-align: left;
+  }
+
+  .leaderboard-table th {
+    background-color: var(--blue); /* Header background */
+    color: var(--foreground); /* Header text color */
+  }
+
+  .leaderboard-table tbody tr:nth-child(even) {
+    background-color: var(--highlight); /* Alternate row color */
+  }

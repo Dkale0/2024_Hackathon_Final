@@ -1,0 +1,26 @@
+.dashboard {
+  padding: 20px;
+  background-color: var(--foreground);
+  border-radius: 10px;
+  max-height: 80vh; /* Keep max height for scrolling */
+  overflow-y: auto; /* Enable vertical scrolling */
+  width: 100%;
+}
+
+.metric-card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  border-radius: 8px;
+  width: 200px; /* Adjust width as needed */
+  text-align: center;
+  background-color: var(--highlight);
+}
+
+/* Add styles for the search input */
+.dashboard input[type="text"] {
+  width: 100%; /* Full width */
+  padding: 10px; /* Padding for better appearance */
+  margin-bottom: 20px; /* Space below the input */
+  border: 1px solid var(--border);
+  border-radius: 5px; /* Rounded corners */
+}

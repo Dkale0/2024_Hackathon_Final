@@ -1,0 +1,14 @@
+{
+    "id": 7,
+    "title": "EQH Onboarding",
+    "description": "Quick, high-level overview of consuming from EQH.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["EQH", "HNB", "Onboarding"],
+    "achievements": [],
+    "leaderboard": [
+      { "name": "Alice", "score": 100 },
+      { "name": "Bob", "score": 95 }
+    ]
+  }

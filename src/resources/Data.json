@@ -1,0 +1,58 @@
+[
+  {
+    "metric": "Completed Quests",
+    "value": 45
+  },
+  {
+    "metric": "Active Learners",
+    "value": 120
+  },
+  {
+    "metric": "Avg Completion Time (hrs)",
+    "value": 2.5
+  },
+  {
+    "metric": "Challenges Completed",
+    "value": 38
+  },
+  {
+    "metric": "New Learners",
+    "value": 25
+  },
+  {
+    "metric": "Feedback Score",
+    "value": 4.7
+  },
+  {
+    "metric": "Completion Rate",
+    "value": "85%"
+  },
+  {
+    "metric": "Avg Challenge Time (mins)",
+    "value": 15
+  },
+  {
+    "metric": "Total Quests Available",
+    "value": 12
+  },
+  {
+    "metric": "Avg Learner Rating",
+    "value": 4.6
+  },
+  {
+    "metric": "Leaderboard Rank",
+    "value": "2nd"
+  },
+  {
+    "metric": "Courses Completed",
+    "value": 35
+  },
+  {
+    "metric": "Learning Hours Spent",
+    "value": 220
+  },
+  {
+    "metric": "Team Collaborations",
+    "value": 8
+  }
+]

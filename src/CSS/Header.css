@@ -1,0 +1,57 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; /* Aligns text vertically in the center */
+  padding: 15px 20px;
+  background-color: var(--onyx);
+  height: 70px;
+  border-bottom: 2px solid var(--border);
+}
+
+/* Main Content */
+.main-content {
+  display: flex; /* Align sidebar and content section horizontally */
+  flex: 1; /* Allow the main content area to grow */
+  overflow: hidden; /* Prevent overflow of content */
+}
+
+.welcome-text {
+  color: var(--primary); /* Set to energy green */
+  font-size: 1.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.arcade-title {
+  display: flex;
+  align-items: flex-start;
+  font-size: 1em;
+  font-weight: normal;
+  color: var(--primary);
+  margin: 0;
+}
+
+.arcade-fun {
+  color: var(--primary); /* Primary color for "FUN" */
+  margin-right: 5px; 
+}
+
+
+.arcade-ar {
+  color: var(--blue); /* Blue for "AR" */
+  font-weight: bold;
+}
+
+.arcade-cade {
+  color: var(--primary); /* Primary color for "CADE" */
+}
+
+.arcade-title-link {
+  text-decoration: none; /* Remove underline from link */
+  color: inherit; /* Use the inherited text color */
+}
+
+.arcade-title-link:hover {
+  color: var(--yourHoverColor); /* Change color on hover if desired */
+}

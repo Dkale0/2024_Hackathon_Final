@@ -1,0 +1,34 @@
+[
+    {
+      "category": "Engagement",
+      "metrics": [
+        { "metric": "Active", "value": 120 },
+        { "metric": "New", "value": 25 },
+        { "metric": "Rating", "value": 4.6 }
+      ]
+    },
+    {
+      "category": "Progress",
+      "metrics": [
+        { "metric": "Completion", "value": "85" },
+        { "metric": "Courses", "value": 35 },
+        { "metric": "Quests", "value": 45 }
+      ]
+    },
+    {
+      "category": "Efficiency",
+      "metrics": [
+        { "metric": "Average Time", "value": 2.5 },
+        { "metric": "Challenge", "value": 15 },
+        { "metric": "Hours", "value": 220 }
+      ]
+    },
+    {
+      "category": "Collaboration",
+      "metrics": [
+        { "metric": "Teams", "value": 8 },
+        { "metric": "Total", "value": 12 }
+      ]
+    }
+  ]
+  

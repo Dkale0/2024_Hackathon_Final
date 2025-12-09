@@ -1,0 +1,15 @@
+{
+    "id": 4,
+    "title": "Cloud Expert",
+    "description": "Practice and refresh yourself on important aspects of Cloud architecture and infrastructure setup and use. Designed for individuals who have completed the prequel 'Cloud Basics' skills course already.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 10,
+    "tags": ["Cloud"],
+    "achievements": [],
+    "leaderboard": [
+      { "name": "Geoff", "score": 95 },
+      { "name": "Sam", "score": 95 },
+      { "name": "Jenny", "score": 92 }
+    ]
+  }

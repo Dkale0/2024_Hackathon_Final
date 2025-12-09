@@ -1,0 +1,56 @@
+/* CSS/Sidebar.css */
+.sidebar-container {
+    display: flex;
+    flex-direction: row; /* Align items in a row */
+    justify-content: space-between; /* Space between items */
+    align-items: center; /* Center items vertically */
+    height: 60px; /* Set a height for the header */
+    border-bottom: 1px solid var(--border); /* Optional: add a border */
+    background-color: var(--highlight); /* Optional: set a background color */
+    padding: 0 20px; /* Optional: add horizontal padding */
+}
+
+.sidebar-container ul {
+    display: flex; /* Use flexbox to align tabs in a row */
+    list-style: none;
+    padding: 0;
+    margin: 0; /* Remove default margins */
+    flex: 1; /* Allow the list to grow and take available space */
+}
+
+.sidebar-container ul li {
+    background-color: transparent; /* Make background transparent for header */
+    color: var(--charcoal);
+    border: none;
+    padding: 10px 20px; /* Add padding for clickable area */
+    margin-right: 10px; /* Space between tabs */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    text-transform: uppercase; /* Capitalized text */
+    font-size: 1em; /* Ensure same font size */
+}
+
+.sidebar-container ul li:hover {
+    background-color: var(--gold); /* Change hover color */
+}
+
+.sidebar-container ul li.active {
+    background-color: var(--primaryContainer);
+    color: var(--foreground);
+}
+
+.create-button {
+    background-color: transparent; /* Make background transparent for header */
+    color: var(--charcoal);
+    border: none;
+    padding: 10px 20px; /* Add padding for clickable area */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer;
+    text-transform: uppercase; /* Capitalized text */
+    font-size: 1em; /* Ensure same font size */
+    margin-left: auto; /* Push the button to the right */
+}
+
+.create-button:hover {
+    background-color: var(--gold); /* Change background color on hover */
+}

@@ -1,0 +1,14 @@
+{
+  "id": 2,
+  "title": "Workday Training - BSA/MLA",
+  "description": "2024 required annual BSA/MLA training.",
+  "category": "Training",
+  "isFavorite": false,
+  "progress": 0,
+  "tags": ["HNB Required"],
+  "achievements": [],
+  "leaderboard": [
+    { "name": "Alice", "score": 100 },
+    { "name": "Bob", "score": 95 }
+  ]
+}

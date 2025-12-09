@@ -1,0 +1,14 @@
+{
+  "id": 1,
+  "title": "HNB Onboarding",
+  "description": "Learn important HNB websites and set up important personal information.",
+  "category": "Onboarding",
+  "isFavorite": false,
+  "progress": 0,
+  "tags": ["Onboarding"],
+  "achievements": [],
+  "leaderboard": [
+    { "name": "Alice", "score": 99 },
+    { "name": "Bob", "score": 95 }
+  ]
+}

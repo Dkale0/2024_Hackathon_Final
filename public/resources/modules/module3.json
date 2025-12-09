@@ -1,0 +1,19 @@
+{
+    "id": 3,
+    "title": "Cloud Basics",
+    "description": "Learn basics of Cloud infrastructure.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 100,
+    "tags": ["Cloud"],
+    "achievements": [
+      {"name": "Flawless", "desc": "Completed module in a single attempt."}],
+    "leaderboard": [
+      { "name": "Steve", "score": 100 },
+      { "name": "Kendall", "score": 99 },
+      { "name": "Aaron", "score": 93 },
+      { "name": "Harry", "score": 92 },
+      { "name": "David", "score": 91   }
+    ]
+  }
+  

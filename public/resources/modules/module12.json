@@ -1,0 +1,16 @@
+{
+    "id": 12,
+    "title": "Zena Basics",
+    "description": "Learn high-level basics of Zena capabilities and uses at HNB.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["Zena"],
+    "achievements": [
+      {"name": "Flawless", "desc": "Completed module in a single attempt."}
+    ],
+    "leaderboard": [
+      { "name": "Alice", "score": 100 },
+      { "name": "Bob", "score": 95 }
+    ]
+  }

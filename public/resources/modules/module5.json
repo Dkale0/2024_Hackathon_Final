@@ -1,0 +1,14 @@
+{
+    "id": 5,
+    "title": "GCP Onboarding",
+    "description": "Basic GCP onboarding for a new or existing project.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["Cloud", "GCP", "Onboarding"],
+    "achievements": [],
+    "leaderboard": [
+      { "name": "Alice", "score": 100 },
+      { "name": "Bob", "score": 95 }
+    ]
+  }

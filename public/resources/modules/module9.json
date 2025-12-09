@@ -1,0 +1,32 @@
+{
+    "id": 9,
+    "title": "ADO Basics - Story Board",
+    "description": "Introductory module for beginners: learn how to use Azure DevOps story boards and cards. No previous Azure DevOps experience necessary. This module will guide you through the basics.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["ADO Basics", "Agile"],
+    "achievements": [
+      {"name": "Flawless", "desc": "Completed module in a single attempt."},
+      {"name": "Perfect", "desc": "Completed module without a single mistake."}
+    ],
+    "leaderboard": [
+      { "name": "Harry", "score": 100 },
+      { "name": "Jenny", "score": 100 },
+      { "name": "Kandall", "score": 100 },
+      { "name": "Ryan", "score": 100 },
+      { "name": "Steve", "score": 100 },
+      { "name": "Geoff", "score": 99 },
+      { "name": "Scott", "score": 99 },
+      { "name": "Ursula", "score": 99 },
+      { "name": "Katherine", "score": 98 },
+      { "name": "Richard", "score": 98 },
+      { "name": "Reggie", "score": 97 },
+      { "name": "Aaron", "score": 86 },
+      { "name": "Brian", "score": 86 },
+      { "name": "Chad", "score": 80 },
+      { "name": "David", "score": 75 },
+      { "name": "Joseph", "score": 75 },
+      { "name": "Sam", "score": 1 }
+    ]
+  }

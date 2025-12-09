@@ -1,0 +1,16 @@
+{
+    "id": 10,
+    "title": "ADO Basics - Pipelines",
+    "description": "Introductory module for beginners: learn how to use Azure DevOps pipelines. No previous Azure DevOps experience necessary. This module will guide you through the basics.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["ADO Basics", "Pipelines"],
+    "achievements": [
+      {"name": "Flawless", "desc": "Completed module in a single attempt."}
+    ],
+    "leaderboard": [
+      { "name": "Alice", "score": 100 },
+      { "name": "Bob", "score": 95 }
+    ]
+  }

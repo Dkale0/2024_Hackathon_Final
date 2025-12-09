@@ -1,0 +1,16 @@
+{
+    "id": 11,
+    "title": "ADO Basics - Testing",
+    "description": "Introductory module for beginners: learn how to use Azure DevOps test plans, test suites, and test plans. No previous Azure DevOps experience necessary. This module will guide you through the basics, but further training is necessary to understand manual and automated testing at HNB.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 30,
+    "tags": ["ADO Basics", "Testing"],
+    "achievements": [],
+    "leaderboard": [
+      { "name": "Steve", "score": 100 },
+      { "name": "Ursula", "score": 100 },
+      { "name": "Chad", "score": 99 },
+      { "name": "Scott", "score": 97 }
+    ]
+  }

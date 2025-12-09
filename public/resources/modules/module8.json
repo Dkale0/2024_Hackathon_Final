@@ -1,0 +1,14 @@
+{
+    "id": 8,
+    "title": "AGW Connection Setup",
+    "description": "In-depth and comprehensive module covering AGW connection and setup at HNB.",
+    "category": "Skills",
+    "isFavorite": false,
+    "progress": 0,
+    "tags": ["AGW", "HNB"],
+    "achievements": [],
+    "leaderboard": [
+      { "name": "Alice", "score": 100 },
+      { "name": "Bob", "score": 95 }
+    ]
+  }
